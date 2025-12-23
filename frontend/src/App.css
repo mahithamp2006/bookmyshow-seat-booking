@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.container {
+  padding: 20px;
+}
+
+.controls button {
+  margin-right: 10px;
+}
+
+.row {
+  margin-top: 10px;
+}
+
+.actions button {
+  margin: 10px 10px 10px 0;
+}
+
+.status {
+  background: #eafbea;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 90px);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.seat {
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.AVAILABLE {
+  background: #c8f7c5;
+}
+
+.HELD {
+  background: #ffeaa7;
+}
+
+.BOOKED {
+  background: #fab1a0;
+}
+.SELECTED {
+  border: 3px solid black;
+  box-shadow: 0 0 8px black;
+}
